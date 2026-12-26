@@ -1,6 +1,7 @@
 /** Import Lepton stylesheet (Content) ****************************************/
 @import url("css/leptonContent.css");
 
+/** Modified by mwebsite on 2026.12.26.
 /** Add your custom styles below **********************************************/
 @-moz-document url("about:newtab"), url("about:home") {
   
