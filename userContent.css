@@ -2,3 +2,70 @@
 @import url("css/leptonContent.css");
 
 /** Add your custom styles below **********************************************/
+@-moz-document url("about:newtab"), url("about:home") {
+  
+  body {
+    background-color: #f9f9fa !important;
+  }
+
+ 
+  .logo-and-wordmark {
+    display: none !important;
+  }
+
+ 
+  .weather-wrapper,
+  .weather,
+  .ds-top-sites-weather,
+  [data-section-id="weather"],
+  aside:has([class*="weather"]) {
+    display: none !important;
+  }
+
+  
+  .outer-wrapper {
+    padding-top: 16px !important;
+    min-height: 0 !important;
+    height: auto !important;
+  }
+
+  .search-wrapper,
+  .ds-top-sites,
+  [data-section-id="topsites"],
+  .top-sites-list {
+    position: relative !important;
+    top: -110px !important;
+  }
+
+  
+  .search-wrapper {
+    max-width: 600px !important;
+    width: 100% !important;
+    margin-inline: auto !important;
+    padding-top: 0 !important;
+    padding-bottom: 32px !important;
+  }
+
+  
+  .search-wrapper,
+  content-search-handoff-ui {
+    --border-radius-circle: 3px !important;
+    --border-radius-large: 3px !important;
+    --newtab-search-border-radius: 3px !important;
+    --focus-outline-color: #0060e3 !important;
+  }
+
+  .search-wrapper .search-inner-wrapper,
+  .search-wrapper .search-inner-wrapper:focus-within {
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+    background: transparent !important;
+  }
+
+  
+  .top-site-outer .tile {
+    border-radius: 4px !important;
+    box-shadow: 0 1px 4px 0 rgba(12, 12, 13, 0.1) !important;
+  }
+}
