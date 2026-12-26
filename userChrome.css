@@ -1,6 +1,6 @@
 /** Import Lepton stylesheet (Chrome) *****************************************/
 @import url("css/leptonChrome.css");
-
+/* modified by mwebsite on 2026/12/26.
 
 /** Add your custom styles below **********************************************/
 
@@ -21,3 +21,455 @@
   display: none !important;
 }
 */
+/*CSS */
+
+/* 1.  */
+#navigator-toolbox,
+#TabsToolbar,
+.titlebar-buttonbox-container {
+  background-color: #323234 !important;
+}
+
+#navigator-toolbox:-moz-window-inactive,
+#TabsToolbar:-moz-window-inactive {
+  background-color: #3e3e40 !important;
+}
+
+
+.tabbrowser-tab:not([selected="true"]) .tab-label,
+.tabbrowser-tab:not([selected="true"]) .tab-close-button {
+  color: #f9f9fa !important;
+  fill: #f9f9fa !important;
+}
+
+
+.tabbrowser-tab .tab-background {
+  margin-block: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.tabbrowser-tab:not([selected="true"]):hover .tab-background {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+
+.tabbrowser-tab:not([selected="true"])::after {
+  content: "" !important;
+  display: block !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.25) !important;
+  height: 20px !important;
+  margin-block: auto !important;
+}
+
+
+#TabsToolbar {
+  --tab-selected-bgcolor: #ffffff !important;
+  --tab-selected-textcolor: #0c0c0d !important;
+}
+
+.tabbrowser-tab[selected="true"] .tab-background {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border-top: 2px solid #0a84ff !important;
+}
+
+.tabbrowser-tab[selected="true"] .tab-label,
+.tabbrowser-tab[selected="true"] .tab-close-button {
+  color: #0c0c0d !important;
+  fill: #0c0c0d !important;
+}
+
+
+#TabsToolbar .toolbarbutton-icon {
+  fill: #f9f9fa !important;
+  color: #f9f9fa !important;
+}
+
+
+#nav-bar {
+  background-color: #ffffff !important;
+  color: #0c0c0d !important;
+  border-top: none !important;
+}
+
+#PersonalToolbar {
+  background-color: #ffffff !important;
+  color: #0c0c0d !important;
+}
+
+
+#back-button {
+  padding-block: 2px !important;
+}
+
+#back-button > .toolbarbutton-icon {
+  background-color: #ffffff !important;
+  border: 1px solid #cccccc !important;
+  border-radius: 9999px !important;
+  padding: 5px !important;
+  width: 28px !important;
+  height: 28px !important;
+  fill: #0c0c0d !important;
+}
+
+#back-button:not([disabled="true"]):hover > .toolbarbutton-icon {
+  background-color: #ebebed !important;
+  border-color: #b1b1b3 !important;
+}
+
+#back-button[disabled="true"] > .toolbarbutton-icon {
+  opacity: 0.4 !important;
+}
+
+
+#urlbar-background {
+  background-color: #ffffff !important;
+  border: 1px solid #cccccc !important;
+  border-radius: 2px !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background {
+  border-color: #0a84ff !important;
+  box-shadow: 0 0 0 1px #0a84ff !important;
+}
+
+
+
+#TabsToolbar,
+#tabbrowser-tabs {
+  --tab-selected-textcolor: #0c0c0d !important;
+  --lwt-tab-text: #0c0c0d !important;
+}
+
+
+.tabbrowser-tab[selected="true"],
+.tabbrowser-tab[selected="true"] .tab-content,
+.tabbrowser-tab[selected="true"] .tab-label-container,
+.tabbrowser-tab[selected="true"] label {
+  color: #0c0c0d !important;
+}
+
+
+#TabsToolbar .tabbrowser-tab[selected="true"] .tab-close-button {
+  fill: #0c0c0d !important;
+  color: #0c0c0d !important;
+}
+
+
+
+#TabsToolbar .tabbrowser-tab:not([selected], [visuallyselected]),
+#TabsToolbar .tabbrowser-tab:not([selected], [visuallyselected]) .tab-label,
+#TabsToolbar .tabbrowser-tab:not([selected], [visuallyselected]) .tab-close-button {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+  opacity: 1 !important;
+}
+
+
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]),
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]) .tab-label,
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]) .tab-close-button {
+  color: #000000 !important;
+  fill: #000000 !important;
+  opacity: 1 !important;
+}
+
+#nav-bar {
+  padding-block: 4px !important;
+  min-height: 40px !important;
+}
+
+
+#urlbar-container {
+  --urlbar-container-height: 32px !important;
+}
+
+#urlbar {
+  min-height: 32px !important;
+  font-size: 14px !important;
+}
+
+
+
+#nav-bar {
+  padding-block: 5px !important;
+  min-height: 44px !important;
+}
+
+
+#urlbar-container {
+  --urlbar-container-height: 34px !important;
+  padding-block: 0 !important;
+}
+
+#urlbar {
+  min-height: 34px !important;
+  font-size: 14.5px !important;
+}
+
+#urlbar-background {
+  border-radius: 2px !important; /* 実物Photon風の四角い角 */
+}
+
+
+#back-button > .toolbarbutton-icon {
+  width: 32px !important;
+  height: 32px !important;
+  padding: 7px !important;
+}
+
+
+#nav-bar .toolbarbutton-1:not(#back-button) > .toolbarbutton-icon,
+#nav-bar .toolbarbutton-1:not(#back-button) > .toolbarbutton-badge-stack {
+  width: 32px !important;
+  height: 32px !important;
+  padding: 7px !important;
+}
+
+#urlbar,
+#urlbar-background,
+#urlbar-input-container {
+  border-radius: 2px !important;
+  --urlbar-box-border-radius: 2px !important;
+  --toolbarbutton-border-radius: 2px !important;
+}
+
+
+#identity-box,
+#urlbar-search-mode-indicator {
+  border-radius: 2px !important;
+}
+
+:root,
+#nav-bar,
+#urlbar-container,
+#urlbar {
+  --urlbar-border-radius: 2px !important;
+  --urlbar-box-border-radius: 2px !important;
+  --toolbarbutton-border-radius: 2px !important;
+}
+
+#urlbar > #urlbar-background,
+#urlbar[breakout] > #urlbar-background {
+  border-radius: 2px !important;
+  border: 1px solid #cccccc !important;
+}
+
+
+#urlbar-searchmode-switcher,
+#identity-box {
+  border-radius: 2px !important;
+}
+
+#urlbar-searchmode-switcher,
+#urlbar-searchmode-switcher > toolbarbutton,
+#urlbar-searchmode-switcher .toolbarbutton-badge-stack,
+.urlbar-searchmode-switcher-button,
+#identity-box > box,
+#identity-icon-box {
+  border-radius: 2px !important;
+  --border-radius-circle: 2px !important;
+  --toolbarbutton-border-radius: 2px !important;
+}
+
+
+#urlbar {
+  --border-radius-circle: 2px !important;
+  --border-radius-medium: 2px !important;
+}
+
+#urlbar-searchmode-switcher,
+#urlbar-searchmode-switcher *,
+#urlbar-input-container > box:first-child,
+#urlbar-input-container > box:first-child * {
+  border-radius: 2px !important;
+}
+
+
+
+:root {
+  --border-radius-xsmall: 2px !important;
+  --border-radius-small: 2px !important;
+  --border-radius-medium: 2px !important;
+  --border-radius-large: 2px !important;
+  --border-radius-xlarge: 2px !important;
+  --border-radius-circle: 2px !important;
+  --urlbar-inner-border-radius: 2px !important;
+  --toolbarbutton-border-radius: 2px !important;
+}
+
+
+#urlbar-searchmode-switcher,
+#urlbar-searchmode-switcher::before,
+#urlbar-searchmode-switcher::after,
+#urlbar-input-container .urlbar-input-box,
+#identity-box {
+  border-radius: 2px !important;
+}
+
+
+#back-button > .toolbarbutton-icon {
+  border-radius: 9999px !important;
+}
+
+#fxa-toolbar-menu-button + toolbarbutton[id*="vpn"],
+#vpn-button,
+toolbarbutton[label*="VPN"] {
+  display: none !important;
+}
+
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]):hover .tab-background,
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]) .tab-background:hover {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border-top: 2px solid #0a84ff !important;
+  box-shadow: none !important;
+}
+
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]):hover,
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]):hover .tab-label,
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]):hover .tab-close-button {
+  color: #000000 !important;
+  fill: #000000 !important;
+}
+
+
+
+#TabsToolbar {
+  --tab-selected-bgcolor: #f9f9fa !important;
+}
+
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]) .tab-background,
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]):hover .tab-background {
+  background: #f9f9fa !important;
+  background-color: #f9f9fa !important;
+  border-top: none !important; 
+  box-shadow: none !important;
+  position: relative !important;
+}
+
+
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]) .tab-background::before,
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]):hover .tab-background::before {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 2px !important;
+  background-color: #0077ff !important;
+  opacity: 1 !important;
+}
+
+
+#nav-bar,
+#PersonalToolbar {
+  background-color: #f9f9fa !important;
+}
+
+
+#urlbar-background,
+#back-button > .toolbarbutton-icon {
+  background-color: #ffffff !important;
+}
+
+
+
+#navigator-toolbox,
+#TabsToolbar,
+.titlebar-buttonbox-container {
+  background-color: #374c56 !important;
+}
+
+
+#navigator-toolbox:-moz-window-inactive,
+#TabsToolbar:-moz-window-inactive,
+.titlebar-buttonbox-container:-moz-window-inactive {
+  background-color: #465b65 !important;
+}
+
+
+#TabsToolbar .tabbrowser-tab:not([selected], [visuallyselected]) .tab-background {
+  background-color: transparent !important;
+}
+
+#TabsToolbar .tabbrowser-tab:not([selected], [visuallyselected]):hover .tab-background {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+
+.titlebar-button {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+#urlbar[focused="true"] > #urlbar-background,
+#urlbar[open] > #urlbar-background {
+  border-color: #448ae6 !important;
+  box-shadow: 0 0 0 1px #448ae6, 0 0 0 3px rgba(68, 138, 230, 0.25) !important;
+}
+
+
+
+#TabsToolbar .tab-close-button {
+  width: 20px !important;
+  height: 20px !important;
+  padding: 3px !important; 
+  margin-inline-start: 4px !important;
+  margin-inline-end: 0 !important;
+  border-radius: 2px !important;
+  transition: none !important; 
+}
+
+
+#TabsToolbar .tab-close-button > .toolbarbutton-icon {
+  width: 14px !important;
+  height: 14px !important;
+  stroke-width: 1.5px !important;
+}
+
+
+#TabsToolbar .tabbrowser-tab:hover .tab-close-button,
+#TabsToolbar .tabbrowser-tab .tab-close-button:hover {
+  margin-inline-start: 4px !important;
+  margin-inline-end: 0 !important;
+  padding: 3px !important;
+  transform: none !important;
+}
+
+
+#TabsToolbar .tabbrowser-tab:is([selected], [visuallyselected]) .tab-close-button:hover {
+  background-color: rgba(12, 12, 13, 0.1) !important;
+}
+
+#TabsToolbar .tabbrowser-tab:not([selected], [visuallyselected]) .tab-close-button:hover {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+
+.bookmark-item:not([container],) > .toolbarbutton-icon,
+.bookmark-item:not([container],) > .menu-iconic-left > .menu-iconic-icon,
+.tab-icon-image:not([src]) {
+  list-style-image: url("defaultFavicon.svg") !important;
+  -moz-context-properties: fill !important;
+  fill: #5b5b66 !important;
+}
+
+#sidebar-button,
+#sidebar-main,
+#sidebar-launcher-splitter,
+sidebar-main {
+  display: none !important;
+}
+
+#nav-bar #back-button[disabled="true"] > .toolbarbutton-icon,
+#nav-bar #back-button[disabled] > .toolbarbutton-icon {
+  background-color: #ffffff !important;
+  border: 1px solid #c6c7c8 !important; 
+  fill: #b7b7b7 !important;            
+  color: #b7b7b7 !important;
+  opacity: 1 !important;
+}
